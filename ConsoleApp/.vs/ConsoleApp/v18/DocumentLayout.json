@@ -1,0 +1,173 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\gelkalought\\Documents\\eduwork\\c#linq\\ConsoleApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{119329CB-8BC2-498C-9DD9-AD6BDDB7A0A4}|ConsoleApp\\ConsoleApp.csproj|c:\\users\\gelkalought\\documents\\eduwork\\c#linq\\consoleapp\\consoleapp\\queryhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{119329CB-8BC2-498C-9DD9-AD6BDDB7A0A4}|ConsoleApp\\ConsoleApp.csproj|solutionrelative:consoleapp\\queryhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{119329CB-8BC2-498C-9DD9-AD6BDDB7A0A4}|ConsoleApp\\ConsoleApp.csproj|c:\\users\\gelkalought\\documents\\eduwork\\c#linq\\consoleapp\\consoleapp\\iqueryhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{119329CB-8BC2-498C-9DD9-AD6BDDB7A0A4}|ConsoleApp\\ConsoleApp.csproj|solutionrelative:consoleapp\\iqueryhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{119329CB-8BC2-498C-9DD9-AD6BDDB7A0A4}|ConsoleApp\\ConsoleApp.csproj|c:\\users\\gelkalought\\documents\\eduwork\\c#linq\\consoleapp\\consoleapp\\consoleapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{119329CB-8BC2-498C-9DD9-AD6BDDB7A0A4}|ConsoleApp\\ConsoleApp.csproj|solutionrelative:consoleapp\\consoleapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{119329CB-8BC2-498C-9DD9-AD6BDDB7A0A4}|ConsoleApp\\ConsoleApp.csproj|c:\\users\\gelkalought\\documents\\eduwork\\c#linq\\consoleapp\\consoleapp\\outputtypes\\averagegapsinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{119329CB-8BC2-498C-9DD9-AD6BDDB7A0A4}|ConsoleApp\\ConsoleApp.csproj|solutionrelative:consoleapp\\outputtypes\\averagegapsinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{119329CB-8BC2-498C-9DD9-AD6BDDB7A0A4}|ConsoleApp\\ConsoleApp.csproj|c:\\users\\gelkalought\\documents\\eduwork\\c#linq\\consoleapp\\consoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{119329CB-8BC2-498C-9DD9-AD6BDDB7A0A4}|ConsoleApp\\ConsoleApp.csproj|solutionrelative:consoleapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{119329CB-8BC2-498C-9DD9-AD6BDDB7A0A4}|ConsoleApp\\ConsoleApp.csproj|c:\\users\\gelkalought\\documents\\eduwork\\c#linq\\consoleapp\\consoleapp\\model\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{119329CB-8BC2-498C-9DD9-AD6BDDB7A0A4}|ConsoleApp\\ConsoleApp.csproj|solutionrelative:consoleapp\\model\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{119329CB-8BC2-498C-9DD9-AD6BDDB7A0A4}|ConsoleApp\\ConsoleApp.csproj|c:\\users\\gelkalought\\documents\\eduwork\\c#linq\\consoleapp\\consoleapp\\model\\direction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{119329CB-8BC2-498C-9DD9-AD6BDDB7A0A4}|ConsoleApp\\ConsoleApp.csproj|solutionrelative:consoleapp\\model\\direction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{119329CB-8BC2-498C-9DD9-AD6BDDB7A0A4}|ConsoleApp\\ConsoleApp.csproj|c:\\users\\gelkalought\\documents\\eduwork\\c#linq\\consoleapp\\consoleapp\\model\\timeperiod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{119329CB-8BC2-498C-9DD9-AD6BDDB7A0A4}|ConsoleApp\\ConsoleApp.csproj|solutionrelative:consoleapp\\model\\timeperiod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{119329CB-8BC2-498C-9DD9-AD6BDDB7A0A4}|ConsoleApp\\ConsoleApp.csproj|c:\\users\\gelkalought\\documents\\eduwork\\c#linq\\consoleapp\\consoleapp\\model\\delivery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{119329CB-8BC2-498C-9DD9-AD6BDDB7A0A4}|ConsoleApp\\ConsoleApp.csproj|solutionrelative:consoleapp\\model\\delivery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AverageGapsInfo.cs",
+              "DocumentMoniker": "C:\\Users\\gelkalought\\Documents\\eduwork\\c#linq\\ConsoleApp\\ConsoleApp\\OutputTypes\\AverageGapsInfo.cs",
+              "RelativeDocumentMoniker": "ConsoleApp\\OutputTypes\\AverageGapsInfo.cs",
+              "ToolTip": "C:\\Users\\gelkalought\\Documents\\eduwork\\c#linq\\ConsoleApp\\ConsoleApp\\OutputTypes\\AverageGapsInfo.cs",
+              "RelativeToolTip": "ConsoleApp\\OutputTypes\\AverageGapsInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T08:35:14.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ConsoleApp",
+              "DocumentMoniker": "C:\\Users\\gelkalought\\Documents\\eduwork\\c#linq\\ConsoleApp\\ConsoleApp\\ConsoleApp.csproj",
+              "RelativeDocumentMoniker": "ConsoleApp\\ConsoleApp.csproj",
+              "ToolTip": "C:\\Users\\gelkalought\\Documents\\eduwork\\c#linq\\ConsoleApp\\ConsoleApp\\ConsoleApp.csproj",
+              "RelativeToolTip": "ConsoleApp\\ConsoleApp.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-02-10T08:27:24.142Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Address.cs",
+              "DocumentMoniker": "C:\\Users\\gelkalought\\Documents\\eduwork\\c#linq\\ConsoleApp\\ConsoleApp\\Model\\Address.cs",
+              "RelativeDocumentMoniker": "ConsoleApp\\Model\\Address.cs",
+              "ToolTip": "C:\\Users\\gelkalought\\Documents\\eduwork\\c#linq\\ConsoleApp\\ConsoleApp\\Model\\Address.cs",
+              "RelativeToolTip": "ConsoleApp\\Model\\Address.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T08:05:53.269Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Direction.cs",
+              "DocumentMoniker": "C:\\Users\\gelkalought\\Documents\\eduwork\\c#linq\\ConsoleApp\\ConsoleApp\\Model\\Direction.cs",
+              "RelativeDocumentMoniker": "ConsoleApp\\Model\\Direction.cs",
+              "ToolTip": "C:\\Users\\gelkalought\\Documents\\eduwork\\c#linq\\ConsoleApp\\ConsoleApp\\Model\\Direction.cs",
+              "RelativeToolTip": "ConsoleApp\\Model\\Direction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T08:06:13.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TimePeriod.cs",
+              "DocumentMoniker": "C:\\Users\\gelkalought\\Documents\\eduwork\\c#linq\\ConsoleApp\\ConsoleApp\\Model\\TimePeriod.cs",
+              "RelativeDocumentMoniker": "ConsoleApp\\Model\\TimePeriod.cs",
+              "ToolTip": "C:\\Users\\gelkalought\\Documents\\eduwork\\c#linq\\ConsoleApp\\ConsoleApp\\Model\\TimePeriod.cs",
+              "RelativeToolTip": "ConsoleApp\\Model\\TimePeriod.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T08:06:05.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IQueryHelper.cs",
+              "DocumentMoniker": "C:\\Users\\gelkalought\\Documents\\eduwork\\c#linq\\ConsoleApp\\ConsoleApp\\IQueryHelper.cs",
+              "RelativeDocumentMoniker": "ConsoleApp\\IQueryHelper.cs",
+              "ToolTip": "C:\\Users\\gelkalought\\Documents\\eduwork\\c#linq\\ConsoleApp\\ConsoleApp\\IQueryHelper.cs",
+              "RelativeToolTip": "ConsoleApp\\IQueryHelper.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAgAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T08:01:29.031Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "QueryHelper.cs",
+              "DocumentMoniker": "C:\\Users\\gelkalought\\Documents\\eduwork\\c#linq\\ConsoleApp\\ConsoleApp\\QueryHelper.cs",
+              "RelativeDocumentMoniker": "ConsoleApp\\QueryHelper.cs",
+              "ToolTip": "C:\\Users\\gelkalought\\Documents\\eduwork\\c#linq\\ConsoleApp\\ConsoleApp\\QueryHelper.cs",
+              "RelativeToolTip": "ConsoleApp\\QueryHelper.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAAAFgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T08:00:44.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\gelkalought\\Documents\\eduwork\\c#linq\\ConsoleApp\\ConsoleApp\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp\\Program.cs",
+              "ToolTip": "C:\\Users\\gelkalought\\Documents\\eduwork\\c#linq\\ConsoleApp\\ConsoleApp\\Program.cs",
+              "RelativeToolTip": "ConsoleApp\\Program.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T08:00:20.378Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Delivery.cs",
+              "DocumentMoniker": "C:\\Users\\gelkalought\\Documents\\eduwork\\c#linq\\ConsoleApp\\ConsoleApp\\Model\\Delivery.cs",
+              "RelativeDocumentMoniker": "ConsoleApp\\Model\\Delivery.cs",
+              "ToolTip": "C:\\Users\\gelkalought\\Documents\\eduwork\\c#linq\\ConsoleApp\\ConsoleApp\\Model\\Delivery.cs",
+              "RelativeToolTip": "ConsoleApp\\Model\\Delivery.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAwwA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T08:00:03.636Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
